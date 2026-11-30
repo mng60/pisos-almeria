@@ -4,41 +4,41 @@
   "motivo": null,
   "ultimo_fallo": null,
   "ultimo_n": 7,
-  "ultimo_ok": "2026-11-29"
+  "ultimo_ok": "2026-11-30"
  },
  "habitaclia": {
   "fallos_seguidos": 0,
   "motivo": null,
   "ultimo_fallo": null,
   "ultimo_n": 13,
-  "ultimo_ok": "2026-11-29"
+  "ultimo_ok": "2026-11-30"
  },
  "idealista": {
   "fallos_seguidos": 0,
   "motivo": null,
   "ultimo_fallo": null,
-  "ultimo_n": 12,
-  "ultimo_ok": "2026-11-29"
+  "ultimo_n": 11,
+  "ultimo_ok": "2026-11-30"
  },
  "milanuncios": {
   "fallos_seguidos": 0,
   "motivo": null,
   "ultimo_fallo": null,
   "ultimo_n": 5,
-  "ultimo_ok": "2026-11-29"
+  "ultimo_ok": "2026-11-30"
  },
  "pisoscom": {
   "fallos_seguidos": 0,
   "motivo": null,
   "ultimo_fallo": null,
   "ultimo_n": 25,
-  "ultimo_ok": "2026-11-29"
+  "ultimo_ok": "2026-11-30"
  },
  "yaencontre": {
   "fallos_seguidos": 0,
   "motivo": null,
   "ultimo_fallo": null,
   "ultimo_n": 7,
-  "ultimo_ok": "2026-11-29"
+  "ultimo_ok": "2026-11-30"
  }
 }
