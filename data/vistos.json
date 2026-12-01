@@ -45,6 +45,29 @@
   "ultima_ausencia": null,
   "ultima_vez": "2026-12-01"
  },
+ "idealista:98966346": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": "si",
+   "banos": 1,
+   "barrio": "Zapillo",
+   "foto": "https://img4.idealista.com/blur/340_280_mq/0/id.pro.es.image.master/b7/71/21/1029731851.jpg",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "98966346",
+   "m2": 70,
+   "nota_garaje": null,
+   "planta": "1ª planta exterior con ascensor",
+   "portal": "idealista",
+   "precio": 700,
+   "url": "https://www.idealista.com/inmueble/98966346/",
+   "zona": "Zapillo"
+  },
+  "primera_vez": "2026-12-01",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-01"
+ },
  "milanuncios:618754729": {
   "ausencias": 0,
   "descartado": false,
@@ -111,6 +134,29 @@
    "zona": "Zapillo"
   },
   "primera_vez": "2026-11-20",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-01"
+ },
+ "yaencontre:70733-113209561": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": "si",
+   "banos": 1,
+   "barrio": "Centro",
+   "foto": "https://media.yaencontre.com/img/photo/w380/70733/70733-57980830-1537488740.jpg",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "70733-113209561",
+   "m2": 60,
+   "nota_garaje": null,
+   "planta": "Planta 1ª",
+   "portal": "yaencontre",
+   "precio": 600,
+   "url": "https://www.yaencontre.com/alquiler/piso/inmueble-70733-113209561",
+   "zona": "Centro"
+  },
+  "primera_vez": "2026-12-01",
   "ultima_ausencia": null,
   "ultima_vez": "2026-12-01"
  }
