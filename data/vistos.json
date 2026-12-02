@@ -45,6 +45,29 @@
   "ultima_ausencia": null,
   "ultima_vez": "2026-12-02"
  },
+ "idealista:113209561": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": "si",
+   "banos": 1,
+   "barrio": "Centro",
+   "foto": "https://img4.idealista.com/blur/480_360_mq/0/id.pro.es.image.master/5f/65/76/1496848363.jpg",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "113209561",
+   "m2": 60,
+   "nota_garaje": null,
+   "planta": "1ª planta exterior con ascensor",
+   "portal": "idealista",
+   "precio": 600,
+   "url": "https://www.idealista.com/inmueble/113209561/",
+   "zona": "Centro"
+  },
+  "primera_vez": "2026-12-02",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-02"
+ },
  "idealista:98966346": {
   "ausencias": 0,
   "descartado": false,
