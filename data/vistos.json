@@ -114,6 +114,29 @@
   "ultima_ausencia": null,
   "ultima_vez": "2026-12-03"
  },
+ "idealista:113231684": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": "si",
+   "banos": 1,
+   "barrio": "Zapillo",
+   "foto": "https://img4.idealista.com/blur/340_280_mq/0/id.pro.es.image.master/a8/b1/b7/1497824116.jpg",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "113231684",
+   "m2": 70,
+   "nota_garaje": null,
+   "planta": "2ª planta exterior con ascensor",
+   "portal": "idealista",
+   "precio": 600,
+   "url": "https://www.idealista.com/inmueble/113231684/",
+   "zona": "Zapillo"
+  },
+  "primera_vez": "2026-12-03",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-03"
+ },
  "idealista:98966346": {
   "ausencias": 1,
   "descartado": false,
@@ -223,6 +246,29 @@
    "portal": "pisoscom",
    "precio": 600,
    "url": "https://www.pisos.com/alquilar/piso-ciudad_jardin_tagarete_zapillo04007-697415168_279300/",
+   "zona": "Zapillo"
+  },
+  "primera_vez": "2026-12-03",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-03"
+ },
+ "yaencontre:70154-113231684": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": "si",
+   "banos": 1,
+   "barrio": "Ciudad Jardín - Tagarete - El Zapillo",
+   "foto": "https://media.yaencontre.com/img/photo/w380/70154/70154-57994498-1538228988.jpg",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "70154-113231684",
+   "m2": 70,
+   "nota_garaje": null,
+   "planta": "Planta 2ª",
+   "portal": "yaencontre",
+   "precio": 600,
+   "url": "https://www.yaencontre.com/alquiler/piso/inmueble-70154-113231684",
    "zona": "Zapillo"
   },
   "primera_vez": "2026-12-03",
