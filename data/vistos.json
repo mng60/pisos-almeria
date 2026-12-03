@@ -1,4 +1,50 @@
 {
+ "fotocasa:188550608": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": null,
+   "banos": 1,
+   "barrio": "Ciudad Jardín - Tagarete - El Zapillo",
+   "foto": "https://static.fotocasa.es/images/ads/9c282a93-fe70-479e-a346-61928734a635?rule=original",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "188550608",
+   "m2": 53,
+   "nota_garaje": null,
+   "planta": null,
+   "portal": "fotocasa",
+   "precio": 600,
+   "url": "https://www.fotocasa.es/es/alquiler/vivienda/almeria-capital/aire-acondicionado-amueblado/188550608/d",
+   "zona": "Zapillo"
+  },
+  "primera_vez": "2026-12-03",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-03"
+ },
+ "habitaclia:45acf3c6-4733-47a6-acbf-dda2d9748e21": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": null,
+   "banos": 1,
+   "barrio": "Ciudad Jardín - Tagarete - El Zapillo",
+   "foto": "https://static.fotocasa.es/images/ads/9c282a93-fe70-479e-a346-61928734a635?rule=web_370x277_ar",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "45acf3c6-4733-47a6-acbf-dda2d9748e21",
+   "m2": 53,
+   "nota_garaje": null,
+   "planta": "3º",
+   "portal": "habitaclia",
+   "precio": 600,
+   "url": "https://www.habitaclia.com/alquiler/planta-intermedia/ciudad-jardin-tagarete-el-zapillo/almeria-capital/45acf3c6-4733-47a6-acbf-dda2d9748e21/d",
+   "zona": "Zapillo"
+  },
+  "primera_vez": "2026-12-03",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-03"
+ },
  "idealista:102535568": {
   "ausencias": 0,
   "descartado": false,
@@ -20,7 +66,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-02"
+  "ultima_vez": "2026-12-03"
  },
  "idealista:109485526": {
   "ausencias": 0,
@@ -43,7 +89,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-02"
+  "ultima_vez": "2026-12-03"
  },
  "idealista:113209561": {
   "ausencias": 0,
@@ -66,10 +112,10 @@
   },
   "primera_vez": "2026-12-02",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-02"
+  "ultima_vez": "2026-12-03"
  },
  "idealista:98966346": {
-  "ausencias": 0,
+  "ausencias": 1,
   "descartado": false,
   "piso": {
    "ascensor": "si",
@@ -88,7 +134,7 @@
    "zona": "Zapillo"
   },
   "primera_vez": "2026-12-01",
-  "ultima_ausencia": null,
+  "ultima_ausencia": "2026-12-03",
   "ultima_vez": "2026-12-02"
  },
  "milanuncios:618754729": {
@@ -112,7 +158,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-02"
+  "ultima_vez": "2026-12-03"
  },
  "milanuncios:625975574": {
   "ausencias": 0,
@@ -135,10 +181,10 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-02"
+  "ultima_vez": "2026-12-03"
  },
  "pisoscom:65090503121_531948": {
-  "ausencias": 0,
+  "ausencias": 1,
   "descartado": false,
   "piso": {
    "ascensor": null,
@@ -157,8 +203,31 @@
    "zona": "Zapillo"
   },
   "primera_vez": "2026-11-20",
-  "ultima_ausencia": null,
+  "ultima_ausencia": "2026-12-03",
   "ultima_vez": "2026-12-02"
+ },
+ "pisoscom:697415168_279300": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": null,
+   "banos": 1,
+   "barrio": "Ciudad Jardín-Tagarete-Zapillo",
+   "foto": "https://fotos.imghs.net/mm-wp/2793/697415168.279300/2793_697415168_4d84156c-bca0-4ea3-84a8-302ae6836e1a.jpg",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "697415168_279300",
+   "m2": 53,
+   "nota_garaje": null,
+   "planta": "3ª planta",
+   "portal": "pisoscom",
+   "precio": 600,
+   "url": "https://www.pisos.com/alquilar/piso-ciudad_jardin_tagarete_zapillo04007-697415168_279300/",
+   "zona": "Zapillo"
+  },
+  "primera_vez": "2026-12-03",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-03"
  },
  "yaencontre:70733-113209561": {
   "ausencias": 0,
@@ -181,6 +250,6 @@
   },
   "primera_vez": "2026-12-01",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-02"
+  "ultima_vez": "2026-12-03"
  }
 }
