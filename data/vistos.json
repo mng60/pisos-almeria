@@ -206,6 +206,29 @@
   "ultima_ausencia": null,
   "ultima_vez": "2026-12-04"
  },
+ "milanuncios:628774696": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": null,
+   "banos": 1,
+   "barrio": "Centro - C. Murcia",
+   "foto": null,
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "628774696",
+   "m2": 65,
+   "nota_garaje": null,
+   "planta": "bajo",
+   "portal": "milanuncios",
+   "precio": 700,
+   "url": "https://www.milanuncios.com/alquiler-de-pisos-en-almeria-almeria/centro-c-murcia-628774696.htm",
+   "zona": "Centro"
+  },
+  "primera_vez": "2026-12-04",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-04"
+ },
  "pisoscom:65090503121_531948": {
   "ausencias": 2,
   "descartado": false,
