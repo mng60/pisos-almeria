@@ -20,7 +20,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  },
  "habitaclia:45acf3c6-4733-47a6-acbf-dda2d9748e21": {
   "ausencias": 0,
@@ -43,7 +43,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  },
  "idealista:102535568": {
   "ausencias": 0,
@@ -66,7 +66,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  },
  "idealista:109485526": {
   "ausencias": 0,
@@ -89,7 +89,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  },
  "idealista:113209561": {
   "ausencias": 0,
@@ -112,7 +112,7 @@
   },
   "primera_vez": "2026-12-02",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  },
  "idealista:113231684": {
   "ausencias": 0,
@@ -135,10 +135,10 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  },
  "idealista:98966346": {
-  "ausencias": 1,
+  "ausencias": 2,
   "descartado": false,
   "piso": {
    "ascensor": "si",
@@ -157,7 +157,7 @@
    "zona": "Zapillo"
   },
   "primera_vez": "2026-12-01",
-  "ultima_ausencia": "2026-12-03",
+  "ultima_ausencia": "2026-12-04",
   "ultima_vez": "2026-12-02"
  },
  "milanuncios:618754729": {
@@ -181,7 +181,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  },
  "milanuncios:625975574": {
   "ausencias": 0,
@@ -204,10 +204,10 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  },
  "pisoscom:65090503121_531948": {
-  "ausencias": 1,
+  "ausencias": 2,
   "descartado": false,
   "piso": {
    "ascensor": null,
@@ -226,7 +226,7 @@
    "zona": "Zapillo"
   },
   "primera_vez": "2026-11-20",
-  "ultima_ausencia": "2026-12-03",
+  "ultima_ausencia": "2026-12-04",
   "ultima_vez": "2026-12-02"
  },
  "pisoscom:697415168_279300": {
@@ -250,7 +250,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  },
  "yaencontre:70154-113231684": {
   "ausencias": 0,
@@ -273,7 +273,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  },
  "yaencontre:70733-113209561": {
   "ausencias": 0,
@@ -296,6 +296,6 @@
   },
   "primera_vez": "2026-12-01",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-03"
+  "ultima_vez": "2026-12-04"
  }
 }
