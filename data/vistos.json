@@ -20,7 +20,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  },
  "habitaclia:45acf3c6-4733-47a6-acbf-dda2d9748e21": {
   "ausencias": 0,
@@ -43,7 +43,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  },
  "idealista:102535568": {
   "ausencias": 0,
@@ -66,7 +66,30 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
+ },
+ "idealista:105146591": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": "si",
+   "banos": 1,
+   "barrio": "Centro",
+   "foto": "https://img4.idealista.com/blur/340_280_mq/0/id.pro.es.image.master/d3/4d/2c/1463508294.jpg",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "105146591",
+   "m2": 80,
+   "nota_garaje": null,
+   "planta": "7ª planta exterior con ascensor",
+   "portal": "idealista",
+   "precio": 700,
+   "url": "https://www.idealista.com/inmueble/105146591/",
+   "zona": "Centro"
+  },
+  "primera_vez": "2026-12-07",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-07"
  },
  "idealista:109485526": {
   "ausencias": 0,
@@ -89,7 +112,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  },
  "idealista:113209561": {
   "ausencias": 0,
@@ -112,7 +135,7 @@
   },
   "primera_vez": "2026-12-02",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  },
  "idealista:113231684": {
   "ausencias": 0,
@@ -121,7 +144,7 @@
    "ascensor": "si",
    "banos": 1,
    "barrio": "Zapillo",
-   "foto": "https://img4.idealista.com/blur/340_280_mq/0/id.pro.es.image.master/a8/b1/b7/1497824116.jpg",
+   "foto": "https://img4.idealista.com/blur/480_360_mq/0/id.pro.es.image.master/a8/b1/b7/1497824116.jpg",
    "garaje": null,
    "habitaciones": 2,
    "id": "113231684",
@@ -135,7 +158,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  },
  "milanuncios:618754729": {
   "ausencias": 0,
@@ -158,7 +181,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  },
  "milanuncios:625975574": {
   "ausencias": 0,
@@ -181,7 +204,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  },
  "milanuncios:628774696": {
   "ausencias": 0,
@@ -204,7 +227,7 @@
   },
   "primera_vez": "2026-12-04",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  },
  "pisoscom:697415168_279300": {
   "ausencias": 0,
@@ -227,7 +250,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  },
  "yaencontre:70154-113231684": {
   "ausencias": 0,
@@ -250,7 +273,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  },
  "yaencontre:70733-113209561": {
   "ausencias": 0,
@@ -273,6 +296,6 @@
   },
   "primera_vez": "2026-12-01",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-06"
+  "ultima_vez": "2026-12-07"
  }
 }
