@@ -252,6 +252,29 @@
   "ultima_ausencia": null,
   "ultima_vez": "2026-12-09"
  },
+ "pisoscom:70051018812_100500": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": null,
+   "banos": 1,
+   "barrio": "Oliveros-Altamira-Barrio Alto",
+   "foto": "https://fotos.imghs.net/mm-wp/1005/3230323631323039/ba2f8977-1ee9-40ed-946e-7ffc591a3b13.jpg",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "70051018812_100500",
+   "m2": 57,
+   "nota_garaje": null,
+   "planta": "2ª planta",
+   "portal": "pisoscom",
+   "precio": 600,
+   "url": "https://www.pisos.com/alquilar/piso-oliveros_altamira_barrio_alto04005-70051018812_100500/",
+   "zona": "Oliveros / Altamira"
+  },
+  "primera_vez": "2026-12-09",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-09"
+ },
  "yaencontre:53365-113266745": {
   "ausencias": 0,
   "descartado": false,
