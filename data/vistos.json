@@ -75,7 +75,7 @@
    "ascensor": "si",
    "banos": 1,
    "barrio": "Centro",
-   "foto": "https://img4.idealista.com/blur/340_280_mq/0/id.pro.es.image.master/d3/4d/2c/1463508294.jpg",
+   "foto": "https://img4.idealista.com/blur/480_360_mq/0/id.pro.es.image.master/cb/7f/07/1499080768.jpg",
    "garaje": null,
    "habitaciones": 2,
    "id": "105146591",
@@ -252,6 +252,29 @@
   "ultima_ausencia": null,
   "ultima_vez": "2026-12-09"
  },
+ "yaencontre:53365-113266745": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": null,
+   "banos": 1,
+   "barrio": "Barrio Alto - San Félix - Oliveros - Altamira",
+   "foto": "https://media.yaencontre.com/img/photo/w380/53365/53365-58016197-1539244794.jpg",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "53365-113266745",
+   "m2": 57,
+   "nota_garaje": null,
+   "planta": "Planta 2ª",
+   "portal": "yaencontre",
+   "precio": 600,
+   "url": "https://www.yaencontre.com/alquiler/piso/inmueble-53365-113266745",
+   "zona": "Oliveros / Altamira"
+  },
+  "primera_vez": "2026-12-09",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-09"
+ },
  "yaencontre:70154-113231684": {
   "ausencias": 0,
   "descartado": false,
@@ -282,7 +305,7 @@
    "ascensor": "si",
    "banos": 1,
    "barrio": "Centro",
-   "foto": "https://media.yaencontre.com/img/photo/w380/70733/70733-57980830-1537488740.jpg",
+   "foto": null,
    "garaje": null,
    "habitaciones": 2,
    "id": "70733-113209561",
@@ -295,6 +318,29 @@
    "zona": "Centro"
   },
   "primera_vez": "2026-12-01",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-09"
+ },
+ "yaencontre:81894-113266793": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": null,
+   "banos": 1,
+   "barrio": "Barrio Alto - San Félix - Oliveros - Altamira",
+   "foto": "https://media.yaencontre.com/img/photo/w380/81894/81894-58016132-1539241501.jpg",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "81894-113266793",
+   "m2": 58,
+   "nota_garaje": null,
+   "planta": "Bajo",
+   "portal": "yaencontre",
+   "precio": 600,
+   "url": "https://www.yaencontre.com/alquiler/piso/inmueble-81894-113266793",
+   "zona": "Oliveros / Altamira"
+  },
+  "primera_vez": "2026-12-09",
   "ultima_ausencia": null,
   "ultima_vez": "2026-12-09"
  }
