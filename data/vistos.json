@@ -20,7 +20,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "habitaclia:45acf3c6-4733-47a6-acbf-dda2d9748e21": {
   "ausencias": 0,
@@ -43,7 +43,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "idealista:102535568": {
   "ausencias": 0,
@@ -66,7 +66,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "idealista:105146591": {
   "ausencias": 0,
@@ -89,7 +89,7 @@
   },
   "primera_vez": "2026-12-07",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "idealista:109485526": {
   "ausencias": 0,
@@ -112,7 +112,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "idealista:113209561": {
   "ausencias": 0,
@@ -135,7 +135,7 @@
   },
   "primera_vez": "2026-12-02",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "idealista:113231684": {
   "ausencias": 0,
@@ -158,30 +158,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
- },
- "milanuncios:618754729": {
-  "ausencias": 2,
-  "descartado": false,
-  "piso": {
-   "ascensor": "si",
-   "banos": 1,
-   "barrio": "Altamira",
-   "foto": null,
-   "garaje": null,
-   "habitaciones": 2,
-   "id": "618754729",
-   "m2": 90,
-   "nota_garaje": null,
-   "planta": "5º",
-   "portal": "milanuncios",
-   "precio": 600,
-   "url": "https://www.milanuncios.com/alquiler-de-pisos-en-almeria-almeria/altamira-618754729.htm",
-   "zona": "Altamira"
-  },
-  "primera_vez": "2026-11-20",
-  "ultima_ausencia": "2026-12-09",
-  "ultima_vez": "2026-12-07"
+  "ultima_vez": "2026-12-10"
  },
  "milanuncios:625975574": {
   "ausencias": 0,
@@ -204,7 +181,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "milanuncios:628774696": {
   "ausencias": 0,
@@ -227,7 +204,7 @@
   },
   "primera_vez": "2026-12-04",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "pisoscom:697415168_279300": {
   "ausencias": 0,
@@ -250,7 +227,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "pisoscom:70051018812_100500": {
   "ausencias": 0,
@@ -273,7 +250,7 @@
   },
   "primera_vez": "2026-12-09",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "yaencontre:53365-113266745": {
   "ausencias": 0,
@@ -296,7 +273,7 @@
   },
   "primera_vez": "2026-12-09",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "yaencontre:70154-113231684": {
   "ausencias": 0,
@@ -319,7 +296,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "yaencontre:70733-113209561": {
   "ausencias": 0,
@@ -342,7 +319,7 @@
   },
   "primera_vez": "2026-12-01",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  },
  "yaencontre:81894-113266793": {
   "ausencias": 0,
@@ -365,6 +342,6 @@
   },
   "primera_vez": "2026-12-09",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-09"
+  "ultima_vez": "2026-12-10"
  }
 }
