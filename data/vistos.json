@@ -20,7 +20,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
+  "ultima_vez": "2026-12-17"
  },
  "habitaclia:45acf3c6-4733-47a6-acbf-dda2d9748e21": {
   "ausencias": 0,
@@ -43,7 +43,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
+  "ultima_vez": "2026-12-17"
  },
  "idealista:102535568": {
   "ausencias": 0,
@@ -66,7 +66,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
+  "ultima_vez": "2026-12-17"
  },
  "idealista:105146591": {
   "ausencias": 0,
@@ -89,7 +89,7 @@
   },
   "primera_vez": "2026-12-07",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
+  "ultima_vez": "2026-12-17"
  },
  "idealista:109485526": {
   "ausencias": 0,
@@ -112,30 +112,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
- },
- "idealista:113209561": {
-  "ausencias": 2,
-  "descartado": false,
-  "piso": {
-   "ascensor": "si",
-   "banos": 1,
-   "barrio": "Centro",
-   "foto": "https://img4.idealista.com/blur/480_360_mq/0/id.pro.es.image.master/5f/65/76/1496848363.jpg",
-   "garaje": null,
-   "habitaciones": 2,
-   "id": "113209561",
-   "m2": 60,
-   "nota_garaje": null,
-   "planta": "1ª planta exterior con ascensor",
-   "portal": "idealista",
-   "precio": 600,
-   "url": "https://www.idealista.com/inmueble/113209561/",
-   "zona": "Centro"
-  },
-  "primera_vez": "2026-12-02",
-  "ultima_ausencia": "2026-12-16",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-17"
  },
  "idealista:113231684": {
   "ausencias": 0,
@@ -158,7 +135,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
+  "ultima_vez": "2026-12-17"
  },
  "milanuncios:625975574": {
   "ausencias": 0,
@@ -181,7 +158,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
+  "ultima_vez": "2026-12-17"
  },
  "milanuncios:628774696": {
   "ausencias": 0,
@@ -204,7 +181,7 @@
   },
   "primera_vez": "2026-12-04",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
+  "ultima_vez": "2026-12-17"
  },
  "pisoscom:697415168_279300": {
   "ausencias": 0,
@@ -227,10 +204,10 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
+  "ultima_vez": "2026-12-17"
  },
  "pisoscom:70051018812_100500": {
-  "ausencias": 0,
+  "ausencias": 1,
   "descartado": false,
   "piso": {
    "ascensor": null,
@@ -249,11 +226,11 @@
    "zona": "Oliveros / Altamira"
   },
   "primera_vez": "2026-12-09",
-  "ultima_ausencia": null,
+  "ultima_ausencia": "2026-12-17",
   "ultima_vez": "2026-12-16"
  },
  "yaencontre:53365-113266745": {
-  "ausencias": 0,
+  "ausencias": 1,
   "descartado": false,
   "piso": {
    "ascensor": null,
@@ -272,7 +249,7 @@
    "zona": "Oliveros / Altamira"
   },
   "primera_vez": "2026-12-09",
-  "ultima_ausencia": null,
+  "ultima_ausencia": "2026-12-17",
   "ultima_vez": "2026-12-16"
  },
  "yaencontre:70154-113231684": {
@@ -296,30 +273,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
- },
- "yaencontre:70733-113209561": {
-  "ausencias": 2,
-  "descartado": false,
-  "piso": {
-   "ascensor": "si",
-   "banos": 1,
-   "barrio": "Centro",
-   "foto": null,
-   "garaje": null,
-   "habitaciones": 2,
-   "id": "70733-113209561",
-   "m2": 60,
-   "nota_garaje": null,
-   "planta": "Planta 1ª",
-   "portal": "yaencontre",
-   "precio": 600,
-   "url": "https://www.yaencontre.com/alquiler/piso/inmueble-70733-113209561",
-   "zona": "Centro"
-  },
-  "primera_vez": "2026-12-01",
-  "ultima_ausencia": "2026-12-16",
-  "ultima_vez": "2026-12-14"
+  "ultima_vez": "2026-12-17"
  },
  "yaencontre:81894-113266793": {
   "ausencias": 0,
@@ -342,6 +296,6 @@
   },
   "primera_vez": "2026-12-09",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-16"
+  "ultima_vez": "2026-12-17"
  }
 }
