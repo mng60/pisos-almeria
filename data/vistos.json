@@ -22,6 +22,29 @@
   "ultima_ausencia": null,
   "ultima_vez": "2026-12-20"
  },
+ "fotocasa:191701927": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": "si",
+   "banos": 1,
+   "barrio": "Ciudad Jardín - Tagarete - El Zapillo",
+   "foto": "https://static.fotocasa.es/images/anuncio/2026/12/20/191701920/5085299410.jpg?rule=original",
+   "garaje": null,
+   "habitaciones": 2,
+   "id": "191701927",
+   "m2": 70,
+   "nota_garaje": null,
+   "planta": null,
+   "portal": "fotocasa",
+   "precio": 550,
+   "url": "https://www.fotocasa.es/es/alquiler/vivienda/almeria-capital/ascensor-amueblado/191701927/d",
+   "zona": "Zapillo"
+  },
+  "primera_vez": "2026-12-20",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-20"
+ },
  "habitaclia:45acf3c6-4733-47a6-acbf-dda2d9748e21": {
   "ausencias": 0,
   "descartado": false,
