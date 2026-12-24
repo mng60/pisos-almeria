@@ -20,30 +20,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-23"
- },
- "fotocasa:191701927": {
-  "ausencias": 2,
-  "descartado": false,
-  "piso": {
-   "ascensor": "si",
-   "banos": 1,
-   "barrio": "Ciudad Jardín - Tagarete - El Zapillo",
-   "foto": "https://static.fotocasa.es/images/anuncio/2026/12/20/191701920/5085299410.jpg?rule=original",
-   "garaje": null,
-   "habitaciones": 2,
-   "id": "191701927",
-   "m2": 70,
-   "nota_garaje": null,
-   "planta": null,
-   "portal": "fotocasa",
-   "precio": 550,
-   "url": "https://www.fotocasa.es/es/alquiler/vivienda/almeria-capital/ascensor-amueblado/191701927/d",
-   "zona": "Zapillo"
-  },
-  "primera_vez": "2026-12-20",
-  "ultima_ausencia": "2026-12-23",
-  "ultima_vez": "2026-12-21"
+  "ultima_vez": "2026-12-24"
  },
  "habitaclia:45acf3c6-4733-47a6-acbf-dda2d9748e21": {
   "ausencias": 0,
@@ -66,30 +43,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-23"
- },
- "habitaclia:47152920-6fb3-4aa8-b250-8f924f081681": {
-  "ausencias": 2,
-  "descartado": false,
-  "piso": {
-   "ascensor": "si",
-   "banos": 1,
-   "barrio": "Ciudad Jardín - Tagarete - El Zapillo",
-   "foto": "https://static.fotocasa.es/images/anuncio/2026/12/20/191701920/5085299410.jpg?rule=web_370x277_ar",
-   "garaje": null,
-   "habitaciones": 2,
-   "id": "47152920-6fb3-4aa8-b250-8f924f081681",
-   "m2": 70,
-   "nota_garaje": null,
-   "planta": null,
-   "portal": "habitaclia",
-   "precio": 550,
-   "url": "https://www.habitaclia.com/alquiler/planta-intermedia/calle-tejar-34/ciudad-jardin-tagarete-el-zapillo/almeria-capital/47152920-6fb3-4aa8-b250-8f924f081681/d",
-   "zona": "Zapillo"
-  },
-  "primera_vez": "2026-12-21",
-  "ultima_ausencia": "2026-12-23",
-  "ultima_vez": "2026-12-21"
+  "ultima_vez": "2026-12-24"
  },
  "idealista:102535568": {
   "ausencias": 0,
@@ -112,7 +66,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-24"
  },
  "idealista:105146591": {
   "ausencias": 0,
@@ -135,7 +89,7 @@
   },
   "primera_vez": "2026-12-07",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-24"
  },
  "idealista:109485526": {
   "ausencias": 0,
@@ -158,7 +112,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-24"
  },
  "idealista:113231684": {
   "ausencias": 0,
@@ -181,7 +135,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-24"
  },
  "milanuncios:625975574": {
   "ausencias": 0,
@@ -204,7 +158,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-24"
  },
  "milanuncios:628774696": {
   "ausencias": 0,
@@ -227,7 +181,7 @@
   },
   "primera_vez": "2026-12-04",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-24"
  },
  "pisoscom:697415168_279300": {
   "ausencias": 0,
@@ -250,7 +204,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-24"
  },
  "yaencontre:70154-113231684": {
   "ausencias": 0,
@@ -273,6 +227,6 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-24"
  }
 }
