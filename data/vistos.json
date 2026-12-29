@@ -204,7 +204,53 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-28"
+  "ultima_vez": "2026-12-29"
+ },
+ "pisoscom:70008322595_100500": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": "si",
+   "banos": 1,
+   "barrio": "Nueva Almería-Cortijo Grande-Vega de Acá",
+   "foto": "https://fotos.imghs.net/mm-wp/1005/3230323631323239/0eb738df-3843-4310-b94a-149d6593f51d.jpg",
+   "garaje": "si",
+   "habitaciones": 2,
+   "id": "70008322595_100500",
+   "m2": 68,
+   "nota_garaje": null,
+   "planta": "3ª planta",
+   "portal": "pisoscom",
+   "precio": 700,
+   "url": "https://www.pisos.com/alquilar/piso-nueva_almeria_cortijo_grande_vega_de_aca04007-70008322595_100500/",
+   "zona": "Vega de Acá"
+  },
+  "primera_vez": "2026-12-29",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-29"
+ },
+ "yaencontre:53365-113387226": {
+  "ausencias": 0,
+  "descartado": false,
+  "piso": {
+   "ascensor": "si",
+   "banos": 1,
+   "barrio": "Nueva Almería - Cortijo Grande - Vega de Acá",
+   "foto": "https://media.yaencontre.com/img/photo/w380/53365/53365-58094039-1542825241.jpg",
+   "garaje": "si",
+   "habitaciones": 2,
+   "id": "53365-113387226",
+   "m2": 68,
+   "nota_garaje": null,
+   "planta": "Planta 3ª",
+   "portal": "yaencontre",
+   "precio": 700,
+   "url": "https://www.yaencontre.com/alquiler/piso/inmueble-53365-113387226",
+   "zona": "Vega de Acá"
+  },
+  "primera_vez": "2026-12-29",
+  "ultima_ausencia": null,
+  "ultima_vez": "2026-12-29"
  },
  "yaencontre:70154-113231684": {
   "ausencias": 0,
