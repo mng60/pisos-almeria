@@ -20,10 +20,10 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2026-12-30"
  },
  "fotocasa:191752636": {
-  "ausencias": 0,
+  "ausencias": 1,
   "descartado": false,
   "piso": {
    "ascensor": null,
@@ -42,11 +42,11 @@
    "zona": "Oliveros / Altamira"
   },
   "primera_vez": "2026-12-29",
-  "ultima_ausencia": null,
+  "ultima_ausencia": "2026-12-30",
   "ultima_vez": "2026-12-29"
  },
  "habitaclia:40b80752-0871-48d9-a48a-a9bdf06654c3": {
-  "ausencias": 0,
+  "ausencias": 1,
   "descartado": false,
   "piso": {
    "ascensor": null,
@@ -65,7 +65,7 @@
    "zona": "Oliveros / Altamira"
   },
   "primera_vez": "2026-12-29",
-  "ultima_ausencia": null,
+  "ultima_ausencia": "2026-12-30",
   "ultima_vez": "2026-12-29"
  },
  "habitaclia:45acf3c6-4733-47a6-acbf-dda2d9748e21": {
@@ -89,7 +89,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2026-12-30"
  },
  "idealista:102535568": {
   "ausencias": 0,
@@ -112,7 +112,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2026-12-30"
  },
  "idealista:105146591": {
   "ausencias": 0,
@@ -135,7 +135,7 @@
   },
   "primera_vez": "2026-12-07",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2026-12-30"
  },
  "idealista:109485526": {
   "ausencias": 0,
@@ -158,10 +158,10 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2026-12-30"
  },
  "idealista:113231684": {
-  "ausencias": 0,
+  "ausencias": 1,
   "descartado": false,
   "piso": {
    "ascensor": "si",
@@ -180,7 +180,7 @@
    "zona": "Zapillo"
   },
   "primera_vez": "2026-12-03",
-  "ultima_ausencia": null,
+  "ultima_ausencia": "2026-12-30",
   "ultima_vez": "2026-12-29"
  },
  "milanuncios:625975574": {
@@ -204,7 +204,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2026-12-30"
  },
  "milanuncios:628774696": {
   "ausencias": 0,
@@ -227,7 +227,7 @@
   },
   "primera_vez": "2026-12-04",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2026-12-30"
  },
  "pisoscom:697415168_279300": {
   "ausencias": 0,
@@ -250,7 +250,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2026-12-30"
  },
  "pisoscom:70008322595_100500": {
   "ausencias": 0,
@@ -273,7 +273,7 @@
   },
   "primera_vez": "2026-12-29",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2026-12-30"
  },
  "yaencontre:53365-113387226": {
   "ausencias": 0,
@@ -296,10 +296,10 @@
   },
   "primera_vez": "2026-12-29",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2026-12-30"
  },
  "yaencontre:70154-113231684": {
-  "ausencias": 0,
+  "ausencias": 1,
   "descartado": false,
   "piso": {
    "ascensor": "si",
@@ -318,7 +318,7 @@
    "zona": "Zapillo"
   },
   "primera_vez": "2026-12-03",
-  "ultima_ausencia": null,
+  "ultima_ausencia": "2026-12-30",
   "ultima_vez": "2026-12-29"
  }
 }
