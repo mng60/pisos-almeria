@@ -20,53 +20,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-31"
- },
- "fotocasa:191752636": {
-  "ausencias": 2,
-  "descartado": false,
-  "piso": {
-   "ascensor": null,
-   "banos": 1,
-   "barrio": "Oliveros - Altamira",
-   "foto": null,
-   "garaje": null,
-   "habitaciones": 2,
-   "id": "191752636",
-   "m2": 75,
-   "nota_garaje": null,
-   "planta": null,
-   "portal": "fotocasa",
-   "precio": 640,
-   "url": "https://www.fotocasa.es/es/alquiler/vivienda/almeria-capital/oliveros-altamira/191752636/d",
-   "zona": "Oliveros / Altamira"
-  },
-  "primera_vez": "2026-12-29",
-  "ultima_ausencia": "2026-12-31",
-  "ultima_vez": "2026-12-29"
- },
- "habitaclia:40b80752-0871-48d9-a48a-a9bdf06654c3": {
-  "ausencias": 2,
-  "descartado": false,
-  "piso": {
-   "ascensor": null,
-   "banos": 1,
-   "barrio": "Oliveros - Altamira",
-   "foto": null,
-   "garaje": null,
-   "habitaciones": 2,
-   "id": "40b80752-0871-48d9-a48a-a9bdf06654c3",
-   "m2": 75,
-   "nota_garaje": null,
-   "planta": null,
-   "portal": "habitaclia",
-   "precio": 640,
-   "url": "https://www.habitaclia.com/alquiler/planta-intermedia/calle-hermanos-pinzon-36/oliveros-altamira/almeria-capital/40b80752-0871-48d9-a48a-a9bdf06654c3/d",
-   "zona": "Oliveros / Altamira"
-  },
-  "primera_vez": "2026-12-29",
-  "ultima_ausencia": "2026-12-31",
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2027-01-01"
  },
  "habitaclia:45acf3c6-4733-47a6-acbf-dda2d9748e21": {
   "ausencias": 0,
@@ -89,7 +43,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-31"
+  "ultima_vez": "2027-01-01"
  },
  "idealista:102535568": {
   "ausencias": 0,
@@ -112,7 +66,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-31"
+  "ultima_vez": "2027-01-01"
  },
  "idealista:105146591": {
   "ausencias": 0,
@@ -135,7 +89,7 @@
   },
   "primera_vez": "2026-12-07",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-31"
+  "ultima_vez": "2027-01-01"
  },
  "idealista:109485526": {
   "ausencias": 0,
@@ -158,30 +112,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-31"
- },
- "idealista:113231684": {
-  "ausencias": 2,
-  "descartado": false,
-  "piso": {
-   "ascensor": "si",
-   "banos": 1,
-   "barrio": "Zapillo",
-   "foto": "https://img4.idealista.com/blur/340_280_mq/0/id.pro.es.image.master/a8/b1/b7/1497824116.jpg",
-   "garaje": null,
-   "habitaciones": 2,
-   "id": "113231684",
-   "m2": 70,
-   "nota_garaje": null,
-   "planta": "2ª planta exterior con ascensor",
-   "portal": "idealista",
-   "precio": 600,
-   "url": "https://www.idealista.com/inmueble/113231684/",
-   "zona": "Zapillo"
-  },
-  "primera_vez": "2026-12-03",
-  "ultima_ausencia": "2026-12-31",
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2027-01-01"
  },
  "milanuncios:625975574": {
   "ausencias": 0,
@@ -204,7 +135,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-31"
+  "ultima_vez": "2027-01-01"
  },
  "milanuncios:628774696": {
   "ausencias": 0,
@@ -227,7 +158,7 @@
   },
   "primera_vez": "2026-12-04",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-31"
+  "ultima_vez": "2027-01-01"
  },
  "pisoscom:697415168_279300": {
   "ausencias": 0,
@@ -250,7 +181,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-31"
+  "ultima_vez": "2027-01-01"
  },
  "pisoscom:70008322595_100500": {
   "ausencias": 0,
@@ -273,7 +204,7 @@
   },
   "primera_vez": "2026-12-29",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-31"
+  "ultima_vez": "2027-01-01"
  },
  "yaencontre:53365-113387226": {
   "ausencias": 0,
@@ -296,29 +227,6 @@
   },
   "primera_vez": "2026-12-29",
   "ultima_ausencia": null,
-  "ultima_vez": "2026-12-31"
- },
- "yaencontre:70154-113231684": {
-  "ausencias": 2,
-  "descartado": false,
-  "piso": {
-   "ascensor": "si",
-   "banos": 1,
-   "barrio": "Ciudad Jardín - Tagarete - El Zapillo",
-   "foto": "https://media.yaencontre.com/img/photo/w380/70154/70154-57994498-1538228988.jpg",
-   "garaje": null,
-   "habitaciones": 2,
-   "id": "70154-113231684",
-   "m2": 70,
-   "nota_garaje": null,
-   "planta": "Planta 2ª",
-   "portal": "yaencontre",
-   "precio": 600,
-   "url": "https://www.yaencontre.com/alquiler/piso/inmueble-70154-113231684",
-   "zona": "Zapillo"
-  },
-  "primera_vez": "2026-12-03",
-  "ultima_ausencia": "2026-12-31",
-  "ultima_vez": "2026-12-29"
+  "ultima_vez": "2027-01-01"
  }
 }
