@@ -20,7 +20,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2027-01-01"
+  "ultima_vez": "2027-01-02"
  },
  "habitaclia:45acf3c6-4733-47a6-acbf-dda2d9748e21": {
   "ausencias": 0,
@@ -43,7 +43,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2027-01-01"
+  "ultima_vez": "2027-01-02"
  },
  "idealista:102535568": {
   "ausencias": 0,
@@ -66,10 +66,10 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2027-01-01"
+  "ultima_vez": "2027-01-02"
  },
  "idealista:105146591": {
-  "ausencias": 0,
+  "ausencias": 1,
   "descartado": false,
   "piso": {
    "ascensor": "si",
@@ -88,7 +88,7 @@
    "zona": "Centro"
   },
   "primera_vez": "2026-12-07",
-  "ultima_ausencia": null,
+  "ultima_ausencia": "2027-01-02",
   "ultima_vez": "2027-01-01"
  },
  "idealista:109485526": {
@@ -112,7 +112,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2027-01-01"
+  "ultima_vez": "2027-01-02"
  },
  "milanuncios:625975574": {
   "ausencias": 0,
@@ -135,7 +135,7 @@
   },
   "primera_vez": "2026-11-20",
   "ultima_ausencia": null,
-  "ultima_vez": "2027-01-01"
+  "ultima_vez": "2027-01-02"
  },
  "milanuncios:628774696": {
   "ausencias": 0,
@@ -158,7 +158,7 @@
   },
   "primera_vez": "2026-12-04",
   "ultima_ausencia": null,
-  "ultima_vez": "2027-01-01"
+  "ultima_vez": "2027-01-02"
  },
  "pisoscom:697415168_279300": {
   "ausencias": 0,
@@ -181,7 +181,7 @@
   },
   "primera_vez": "2026-12-03",
   "ultima_ausencia": null,
-  "ultima_vez": "2027-01-01"
+  "ultima_vez": "2027-01-02"
  },
  "pisoscom:70008322595_100500": {
   "ausencias": 0,
@@ -204,7 +204,7 @@
   },
   "primera_vez": "2026-12-29",
   "ultima_ausencia": null,
-  "ultima_vez": "2027-01-01"
+  "ultima_vez": "2027-01-02"
  },
  "yaencontre:53365-113387226": {
   "ausencias": 0,
@@ -227,6 +227,6 @@
   },
   "primera_vez": "2026-12-29",
   "ultima_ausencia": null,
-  "ultima_vez": "2027-01-01"
+  "ultima_vez": "2027-01-02"
  }
 }
